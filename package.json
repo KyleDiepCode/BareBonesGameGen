@@ -1,0 +1,13 @@
+{
+  "name": "game-gen",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gen": "node gamegen.mjs"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.1",
+    "@langchain/openai": "^1.8.6"
+  }
+}
