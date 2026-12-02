@@ -4,7 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "gen": "node gamegen.mjs"
+    "gen": "node gamegen.mjs",
+    "extract": "node extractGameplay.mjs",
+    "diversity": "node diversity.mjs",
+    "diversity:benchmark": "node diversity.mjs --benchmark",
+    "test": "node --test extractGameplay.test.mjs && node diversity.mjs --test"
   },
   "dependencies": {
     "@langchain/core": "^1.5.1",

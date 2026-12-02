@@ -2,3 +2,8 @@
 node_modules/
 games/
 .DS_Store
+
+evaluations/
+.venv/
+__pycache__/
+*.pyc

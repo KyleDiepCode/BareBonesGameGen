@@ -1,0 +1,8 @@
+The deterministic metadata formatting in diversity.py is adapted from docs.py
+published by GulkoA with GulkoA/gamespace.1 under Apache License 2.0.
+Source: https://huggingface.co/GulkoA/gamespace.1/blob/e5b85295d635b2405032bbdb0d93589efb085425/docs.py
+Changes: no random degradation; optional/missing metadata; omit title/developer
+slots; mechanics-focused structured description; warnings and token chunking.
+The source was reviewed as text. No downloaded Python formatter was executed.
+See THIRD_PARTY_LICENSE_APACHE2.txt for the license.
+The GulkoA pretrained model is separate from UCSC's GameSpace research.

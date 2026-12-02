@@ -1,0 +1,42 @@
+[
+  {
+    "id": "F-0",
+    "description": "Two players alternate moving pieces on a square grid with complete information. Different pieces have fixed movement rules. Capture the opposing leader to win; no randomness or resources are used."
+  },
+  {
+    "id": "F-1",
+    "description": "A solo real-time platformer uses gravity, running and variable-height jumps. Reach the exit through moving platforms; falling returns the player to a checkpoint."
+  },
+  {
+    "id": "F-2",
+    "description": "Players press buttons in time with a fixed sequence of musical beats. Accurate timing builds a combo and misses reduce health. Finish the track with health remaining."
+  },
+  {
+    "id": "F-3",
+    "description": "Build machines and conveyor routes in real time. Machines consume mined resources and electricity to produce components. Meet an escalating production quota while balancing power and supply."
+  },
+  {
+    "id": "F-4",
+    "description": "Players hold secret roles and discuss evidence before voting to eliminate a suspect. A hidden opposing team removes one player each night. Deduce roles and eliminate the opposing team to win."
+  },
+  {
+    "id": "F-5",
+    "description": "A solo turn-based deck run draws five cards and three energy per turn. Cards defeat enemies and encounters add cards. Health persists until the final enemy is defeated or health runs out."
+  },
+  {
+    "id": "F-6",
+    "description": "Rotate and place falling blocks in real time to fill horizontal rows. Complete rows disappear and grant points. Stack height increases pressure; survive until the target score."
+  },
+  {
+    "id": "F-7",
+    "description": "A solo deterministic logic puzzle fills cells with numbers under row, column and region constraints. All clues are visible and there is no time limit. Complete every cell without violating constraints."
+  },
+  {
+    "id": "F-8",
+    "description": "Two players alternate blind bids for limited goods, then trade openly. Money spent cannot be reused. Earn the most value from completed sets after a fixed number of rounds."
+  },
+  {
+    "id": "F-9",
+    "description": "Steer a vehicle in real time, accelerating, braking and turning around a closed track. Tires lose traction at high cornering speed. Complete laps faster than opponents without leaving the course."
+  }
+]
