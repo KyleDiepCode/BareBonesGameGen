@@ -7,10 +7,30 @@
 import { ChatPromptTemplate } from "@langchain/core/prompts";
 import { ChatOpenAI } from "@langchain/openai";
 import { NOTES_MARKER } from "./designNotes.js";
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createInterface } from "node:readline/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+
+function loadEnvFile() {
+  let text;
+  try {
+    text = readFileSync(new URL(".env", import.meta.url), "utf8");
+  } catch (error) {
+    if (error.code === "ENOENT") return;
+    throw error;
+  }
+  for (const line of text.split(/\r?\n/)) {
+    const match = line.match(/^\s*(?:export\s+)?([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$/);
+    if (!match || process.env[match[1]] !== undefined) continue;
+    let value = match[2];
+    if (/^(['"]).*\1$/.test(value)) value = value.slice(1, -1);
+    else value = value.replace(/\s+#.*$/, "").trim();
+    if (value) process.env[match[1]] = value;
+  }
+}
+
+loadEnvFile();
 
 const MODEL = process.env.BAYLEAF_MODEL ?? "openrouter:deepseek/deepseek-v4.1-flash-1017";
 const OUT_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), "games");
